@@ -2,7 +2,7 @@
 
 #(set-global-staff-size 32)
 
-\include "shepherds_music.ly"
+\include "includes/shepherds_music.ly"
 
 \header {
   title = "While Shepherds Watched Their Flocks"

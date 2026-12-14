@@ -2,7 +2,7 @@
 
 #(set-global-staff-size 24)
 
-\include "bethlehem_music.ly"
+\include "includes/bethlehem_music.ly"
 
 \header {
   title = "O Little Town of Bethlehem"
