@@ -11,11 +11,17 @@ melody = \relative c'' {
   \key g \major
   \time 4/4
 
-  % Bar 1-5
+  % Bar Intro 1-4
   b4^\markup \column { "Intro..." "Intro..." } b b d |
   d4. c8 b4 g |
   b4 a b d |
-  b4. a8 g2 \bar "||"
+  b4. a8 g2 \bar "|:"
+
+  % Bar 1-5
+  b4 b b d |
+  d4. c8 b4 g |
+  b4 a b d |
+  b4. a8 g2 |
   b4 b b d |
 
   % Bar 6-10
@@ -45,12 +51,18 @@ harmony = {
   \key g \major
   \time 4/4
 
-  % Bar 1-5
+  % Bar Intro 1-4
   b'4 a'4 g'4 a'8 fis'8 |
   e'4 fis'4 d'4 d'4 |
   g'4 e'4 d'4 fis'4 |
-  e'4 fis'4 b2 \bar "||"
+  e'4 fis'4 b2 \bar "|:"
+
+  % Bar 1-5
   g'4 a'8 g'8 fis'8 e'8 d'4 |
+  b'4 a'4 g'4 a'8 fis'8 |
+  e'4 fis'4 d'4 d'4 |
+  g'4 e'4 d'4 fis'4 |
+  e'4 fis'4 b2 |
 
   % Bar 6-10
   g'4 a'4 fis'4 e'4 |
