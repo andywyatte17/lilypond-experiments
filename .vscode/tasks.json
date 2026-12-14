@@ -9,6 +9,15 @@
       "group": { "kind": "build", "isDefault": true },
       "presentation": { "reveal": "always", "panel": "shared" },
       "problemMatcher": []
+    },
+    {
+      "label": "LilyPond: Convert O Little Town of Bethlehem to PDF",
+      "type": "shell",
+      "command": "${workspaceFolder}/scripts/ly2pdf.sh",
+      "args": ["${workspaceFolder}/xmas-2026/o_little_town_of_bethlehem.ly"],
+      "group": "build",
+      "presentation": { "reveal": "always", "panel": "shared" },
+      "problemMatcher": []
     }
   ]
 }
